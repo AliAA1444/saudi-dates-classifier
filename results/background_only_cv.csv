@@ -1,0 +1,7 @@
+features,classifier,accuracy,macro_f1,acc_mean,f1_mean
+background colour histogram,Logistic Regression,0.451 ± 0.063,0.430 ± 0.060,0.45138282559314585,0.43032149375786055
+background colour histogram,Linear SVM,0.434 ± 0.045,0.401 ± 0.039,0.4342344949242549,0.4013609733968179
+background colour histogram,k-NN,0.423 ± 0.062,0.378 ± 0.056,0.42344861142641343,0.3783446471204827
+background DINOv2 embedding,Logistic Regression,0.624 ± 0.055,0.603 ± 0.060,0.6236618956391895,0.6026697312807309
+background DINOv2 embedding,Linear SVM,0.648 ± 0.055,0.622 ± 0.061,0.648141860614835,0.6216574203776488
+background DINOv2 embedding,k-NN,0.421 ± 0.048,0.405 ± 0.051,0.4207710957239514,0.4051666182911018

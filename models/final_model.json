@@ -1,0 +1,25 @@
+{
+  "features": "C: DINOv2 ViT-S/14",
+  "feature_key": "C",
+  "classifier": "Linear SVM",
+  "augmentation": true,
+  "params": {
+    "C": 0.01
+  },
+  "classes": [
+    "Ajwa",
+    "Anbara",
+    "Khalas",
+    "Medjool",
+    "Raziz",
+    "Safawi",
+    "Sagai",
+    "Shaishi",
+    "Shalabi",
+    "Sukari Galaxy",
+    "Sukari Mofattal",
+    "Sukari Rutab",
+    "Wanan"
+  ],
+  "unsure_threshold": 0.6
+}

@@ -1,0 +1,14 @@
+variety,A: LBP (v1 baseline),B: LBP + HSV colour,C: DINOv2 ViT-S/14
+Ajwa,0.233,0.987,0.96
+Anbara,0.2,0.694,0.769
+Khalas,0.477,0.768,0.8
+Medjool,0.413,0.903,0.981
+Raziz,0.39,0.886,0.857
+Safawi,0.42,0.853,0.747
+Sagai,0.425,0.706,0.862
+Shaishi,0.38,0.61,0.38
+Shalabi,0.276,0.4,0.962
+Sukari Galaxy,0.213,0.587,0.748
+Sukari Mofattal,0.162,0.676,0.657
+Sukari Rutab,0.194,0.512,0.788
+Wanan,0.207,0.821,0.89

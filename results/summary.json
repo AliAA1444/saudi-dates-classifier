@@ -1,0 +1,55 @@
+{
+  "final": {
+    "features": "C: DINOv2 ViT-S/14",
+    "feature_key": "C",
+    "classifier": "Linear SVM",
+    "augmentation": true,
+    "params": {
+      "C": 0.01
+    },
+    "classes": [
+      "Ajwa",
+      "Anbara",
+      "Khalas",
+      "Medjool",
+      "Raziz",
+      "Safawi",
+      "Sagai",
+      "Shaishi",
+      "Shalabi",
+      "Sukari Galaxy",
+      "Sukari Mofattal",
+      "Sukari Rutab",
+      "Wanan"
+    ],
+    "unsure_threshold": 0.6
+  },
+  "threshold": {
+    "rule": "smallest top probability with >= 95% out-of-fold accuracy above it",
+    "oof_share_above": 0.5595567867036011,
+    "oof_acc_above": 0.9504950495049505,
+    "oof_acc_below": 0.6226415094339622,
+    "other_setups_share_flagged_unsure": 0.5263157894736842
+  },
+  "oof_accuracy_final_params": 0.8060941828254847,
+  "background_only_best": {
+    "features": "background DINOv2 embedding",
+    "classifier": "Linear SVM",
+    "cv_accuracy": "0.648 \u00b1 0.055",
+    "accuracy_on_other_setups": 0.171
+  },
+  "data": {
+    "main_photos": 361,
+    "main_dates": 75,
+    "other_setup_photos": 76,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "outer_folds": 4,
+    "inner_folds": 3
+  }
+}

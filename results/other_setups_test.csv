@@ -1,0 +1,4 @@
+features,classifier,augmentation,params,photos,accuracy,top3_accuracy,macro_f1_present_varieties,acc_beige,acc_table,acc_tray,acc_white,Raziz: CV recall -> other setups,Shaishi: CV recall -> other setups,Shalabi: CV recall -> other setups,Sukari Mofattal: CV recall -> other setups,cv_accuracy
+A: LBP (v1 baseline),Logistic Regression,yes,"{""C"": 1.0}",76,0.211,0.474,0.256,0.238,0.222,0.308,0.05,0.39 -> 0.12,0.38 -> 0.24,0.28 -> 0.06,0.16 -> 0.29,0.308 ± 0.042
+B: LBP + HSV colour,Logistic Regression,yes,"{""C"": 0.1}",76,0.039,0.132,0.024,0.048,0.111,0.038,0.0,0.89 -> 0.00,0.61 -> 0.00,0.40 -> 0.00,0.68 -> 0.00,0.730 ± 0.057
+C: DINOv2 ViT-S/14,Linear SVM,yes,"{""C"": 0.01}",76,0.5,0.737,0.486,0.429,0.556,0.462,0.6,0.86 -> 0.59,0.38 -> 0.00,0.96 -> 0.71,0.66 -> 0.59,0.810 ± 0.055

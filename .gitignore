@@ -1,0 +1,15 @@
+# raw downloads (about 1.9 GB) and caches - rebuilt by scripts/
+data/raw/
+data/features/
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local environment and scratch
+.venv/
+venv/
+work/
+.DS_Store
+.gradio/
+flagged/
